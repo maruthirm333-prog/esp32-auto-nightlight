@@ -20,5 +20,5 @@ Reads LDR value on GPIO 34. When value drops below 1500 (darkness), LED on GPIO 
 Adjust `ldrValue < 1500` in code to calibrate for your environment.
 
 ## Part of
-[EC Simplified](https://youtube.com/@ec-simplified) — ESP32 beginner series
+[EC Simplified](https://www.youtube.com/@ECSimplifiedKannada) — ESP32 beginner series
 
